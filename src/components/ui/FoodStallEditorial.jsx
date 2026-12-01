@@ -24,7 +24,7 @@ function WandertailSpread() {
           <div className="flex flex-col items-start w-full">
             <div className="relative w-full aspect-[4/3] overflow-hidden bg-transparent flex justify-start items-start">
               <Picture
-                path="exhibitors/wandertail/books/午後經典"
+                path="exhibitors/wandertail/books/02"
                 label="午後起司盒"
                 ratio="4 / 3"
                 align="left"
@@ -49,7 +49,7 @@ function WandertailSpread() {
           <div className="flex flex-col items-start w-full sm:-translate-y-2">
             <div className="relative w-full aspect-square max-w-[340px] overflow-hidden bg-transparent flex justify-start items-start">
               <Picture
-                path="exhibitors/wandertail/books/素醉起司盒"
+                path="exhibitors/wandertail/books/04"
                 label="素醉起司盒"
                 ratio="1 / 1"
                 align="left"
@@ -75,7 +75,7 @@ function WandertailSpread() {
             </div>
             <div className="relative w-full aspect-[3/4] max-w-[340px] overflow-hidden bg-transparent flex justify-start items-start">
               <Picture
-                path="exhibitors/wandertail/books/百搭起司盒"
+                path="exhibitors/wandertail/books/01"
                 label="百搭起司盒"
                 ratio="3 / 4"
                 align="left"
@@ -88,7 +88,7 @@ function WandertailSpread() {
           <div className="flex flex-col items-start w-full">
             <div className="relative w-full aspect-[4/3] overflow-hidden bg-transparent flex justify-start items-start">
               <Picture
-                path="exhibitors/wandertail/books/飽睏起司盒"
+                path="exhibitors/wandertail/books/05"
                 label="飽睏起司盒"
                 ratio="4 / 3"
                 align="left"
@@ -109,7 +109,7 @@ function WandertailSpread() {
           <div className="flex flex-col items-start w-full">
             <div className="relative w-full aspect-[4/3] overflow-hidden bg-transparent flex justify-start items-start">
               <Picture
-                path="exhibitors/wandertail/books/微醺起司盒"
+                path="exhibitors/wandertail/books/03"
                 label="微醺起司盒"
                 ratio="4 / 3"
                 align="left"
@@ -132,7 +132,7 @@ function WandertailSpread() {
             </div>
             <div className="relative w-full aspect-[3/4] max-w-[340px] overflow-hidden bg-transparent flex justify-start items-start">
               <Picture
-                path="exhibitors/wandertail/books/單人獨享盒"
+                path="exhibitors/wandertail/books/06"
                 label="限定單人獨享盒"
                 ratio="3 / 4"
                 align="left"
@@ -500,12 +500,12 @@ function JammmmSpread() {
 // 5. 激浪特攻本部 ✕ pebbling (純攝影畫廊拼貼排版，完全無圖說文字，全部靠左)
 function PebblingSpread() {
   const photos = [
-    { path: 'exhibitors/pebbling/books/激浪門口', ratio: '4 / 3' },
-    { path: 'exhibitors/pebbling/books/激浪店內飲品', ratio: '3 / 4' },
-    { path: 'exhibitors/pebbling/books/激浪內部1', ratio: '4 / 3' },
-    { path: 'exhibitors/pebbling/books/激浪內部2', ratio: '4 / 3' },
-    { path: 'exhibitors/pebbling/books/Pebbling1', ratio: '3 / 4' },
-    { path: 'exhibitors/pebbling/books/Pebbling2', ratio: '1 / 1' },
+    { path: 'exhibitors/pebbling/books/04', ratio: '4 / 3' },
+    { path: 'exhibitors/pebbling/books/03', ratio: '3 / 4' },
+    { path: 'exhibitors/pebbling/books/05', ratio: '4 / 3' },
+    { path: 'exhibitors/pebbling/books/06', ratio: '4 / 3' },
+    { path: 'exhibitors/pebbling/books/01', ratio: '3 / 4' },
+    { path: 'exhibitors/pebbling/books/02', ratio: '1 / 1' },
   ]
 
   return (
@@ -516,6 +516,37 @@ function PebblingSpread() {
             key={idx}
             className={`relative w-full overflow-hidden bg-transparent flex justify-start items-start ${
               idx === 1 || idx === 4 ? 'sm:translate-y-4' : ''
+            }`}
+          >
+            <Picture
+              path={item.path}
+              ratio={item.ratio}
+              align="left"
+              className="w-full h-full object-cover object-left"
+            />
+          </div>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+// 6. 吉龍里麵包計劃 (純攝影畫廊排版，無圖說文字)
+function JilongliSpread() {
+  const photos = [
+    { path: 'exhibitors/jilongli/books/01', ratio: '3 / 2' },
+    { path: 'exhibitors/jilongli/books/02', ratio: '3 / 4' },
+    { path: 'exhibitors/jilongli/books/03', ratio: '3 / 2' },
+  ]
+
+  return (
+    <div className="w-full">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 lg:gap-10 items-start">
+        {photos.map((item, idx) => (
+          <div
+            key={idx}
+            className={`relative w-full overflow-hidden bg-transparent flex justify-start items-start ${
+              idx === 1 ? 'sm:translate-y-4' : ''
             }`}
           >
             <Picture
@@ -562,6 +593,9 @@ export default function FoodStallEditorial({ vendor }) {
   }
   if (vendor.id === 'pebbling') {
     return <PebblingSpread />
+  }
+  if (vendor.id === 'jilongli') {
+    return <JilongliSpread />
   }
 
   return <DefaultFoodSpread vendor={vendor} />

@@ -57,10 +57,10 @@ def main(path, outdir):
         'Spot1-1': 'library', 'Spot1-2': 'glitch', 'Spot1-3': 'dmp', 'Spot1-4': 'meadowroom',
         'Spot1-5': 'pebbling', 'Spot1-6': 'wandertail', 'Spot1-7': 'onegu', 'Spot1-8': 'narcos',
         'Spot1-9 (SAT)': 'jammmm', 'Spot1-9 (SUN)': 'jilongli',
-        'Spot2-1': 'spec', 'Spot2-2': 'yao', 'Spot2-3': 'carp', 'Spot2-4': 'artqpie', 'Spot2-5': 'springbao',
+        'Spot2-1': 'spec', 'Spot2-2': 'papaya', 'Spot2-3': 'carp', 'Spot2-4': 'artqpie', 'Spot2-5': 'springbao',
         'Spot3-1': 'nowhere', 'Spot3-2': 'nodate', 'Spot3-3': 'childreneyes', 'Spot3-4': 'storage', 'Spot3-5': 'jerrys', 'Spot3-6': 'aaa',
         'Spot4-1': 'prndl', 'Spot4-2': 'booksociety', 'Spot4-3': 'thingbooks', 'Spot4-4': 'thumbbooks',
-        'Spot5-1': 'ssspace', 'Spot5-2': 'papaya', 'Spot5-3': 'phyllshin', 'Spot5-4': 'zitdim', 'Spot5-5': 'licorice', 'Spot5-6': 'weightbooks'
+        'Spot5-1': 'ssspace', 'Spot5-2': 'yao', 'Spot5-3': 'phyllshin', 'Spot5-4': 'zitdim', 'Spot5-5': 'licorice', 'Spot5-6': 'weightbooks'
     }
 
     vendors = {}

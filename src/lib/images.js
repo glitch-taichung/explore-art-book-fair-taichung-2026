@@ -229,7 +229,7 @@ function buildCandidatePaths(path) {
       candidates.push('exhibitors/ssspace/books/open practice')
     }
     if (/exhibitors\/ssspace\/books\/0?2$/.test(path)) {
-      candidates.push('exhibitors/ssspace/books/no thing dies-1')
+      candidates.push('exhibitors/ssspace/books/No Thing Dies 5', 'exhibitors/ssspace/books/no thing dies-1')
     }
     if (/exhibitors\/ssspace\/books\/0?3$/.test(path)) {
       candidates.push('exhibitors/ssspace/books/on display-1')

@@ -9,7 +9,7 @@ export const exhibitors = [
   b('dmp', 'dmp editions', 'Spot 1', ['Taipei']),
   b('meadowroom', '草地房 meadowroom', 'Spot 1', ['Taichung']),
   f('pebbling', '激浪特攻本部 ✕ pebbling', 'Spot 1', ['Taichung']),
-  f('wandertail', '三更小尾巴 WanterTail', 'Spot 1', ['Taichung']),
+  f('wandertail', '三更小尾巴 WanderTail', 'Spot 1', ['Taichung']),
   f('onegu', '頑固油飯 OneGu Steamed Glutinious Rice', 'Spot 1', ['Kaohsiung']),
   f('narcos', 'Narcos.sugar', 'Spot 1', ['Taoyuan']),
   f('jammmm', 'jammm果醬 (SAT)', 'Spot 1', ['Taichung'], [1]),

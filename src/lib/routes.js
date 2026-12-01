@@ -13,7 +13,7 @@ export const VENDOR_SLUGS = {
   dmp: 'dmp-editions',
   meadowroom: 'meadowroom-taichung',
   pebbling: 'kooonoyaro-pebbling-taichung',
-  wandertail: 'wantertail-taichung',
+  wandertail: 'wandertail-taichung',
   onegu: 'onegu-steamed-glutinious-rice',
   narcos: 'narcos-sugar',
   jammmm: 'jammm-taichung',

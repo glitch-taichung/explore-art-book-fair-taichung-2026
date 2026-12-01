@@ -94,7 +94,7 @@ function getVendorDropMappings(vendor) {
   return [{ title: clean, intro: clean }]
 }
 
-const NO_SELECTED_VENDOR_IDS = new Set(['library', 'jilongli'])
+const NO_SELECTED_VENDOR_IDS = new Set(['library'])
 
 function prepareVendorDrawerData(vendor) {
   if (!vendor) {
