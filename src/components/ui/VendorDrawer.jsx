@@ -260,7 +260,7 @@ function prepareVendorDrawerData(vendor) {
   }
 }
 
-function parseAuthorPublisher(it, vendorName) {
+function parseAuthorPublisher(it) {
   if (it.author || it.publisher) {
     return {
       author: it.author || '',
@@ -271,6 +271,13 @@ function parseAuthorPublisher(it, vendorName) {
     return { author: '', publisher: '' }
   }
   const cleanedBy = String(it.by).replace(/[\u2028\u2029\n]+/g, ' ').trim()
+  const pubOnlyMatch = cleanedBy.match(/^published\s+by\s+(.+)$/i)
+  if (pubOnlyMatch) {
+    return {
+      author: '',
+      publisher: pubOnlyMatch[1].trim(),
+    }
+  }
   const parts = cleanedBy.split(/\s*[/／]\s*/).filter(Boolean)
   if (parts.length >= 2) {
     return {
@@ -280,7 +287,7 @@ function parseAuthorPublisher(it, vendorName) {
   }
   return {
     author: parts[0] || '',
-    publisher: vendorName.replace(/（.*?）|\(.*?\)/g, '').trim(),
+    publisher: '',
   }
 }
 
@@ -577,14 +584,14 @@ export default function VendorDrawer({ vendor, onClose, onSelectVendor }) {
         )
         const hasTwoImages =
           (Array.isArray(base.images) && base.images.length >= 2) || hasTwoDiskImages
-        const { author, publisher } = parseAuthorPublisher(base, vendor.name)
+        const { author, publisher } = parseAuthorPublisher(base)
         return { ...base, author, publisher, hasTwoImages }
       })
     : [0, 1, 2].map((idx) => ({
         title: isFood ? `精選餐點 0${idx + 1}` : `精選書目 0${idx + 1}`,
         subtitle: '',
         author: '',
-        publisher: vendor.name.replace(/（.*?）|\(.*?\)/g, '').trim(),
+        publisher: '',
         bio: '選書與作品介紹整理中。',
         hasTwoImages: false,
       }))
